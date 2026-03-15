@@ -1,0 +1,15 @@
+# “TaskFlow API”
+
+A production-style REST API for a task/project management app (like a mini Jira / Trello).
+
+Features at the end of the course:
+* User authentication (JWT + refresh tokens)
+* Role-based access (user / admin)
+* Projects & tasks CRUD
+* File uploads (attachments)
+* Pagination, filtering, search
+* Background jobs (email notifications)
+* Caching with Redis
+* Rate limiting & security
+* Testing
+* Dockerized & deployed
